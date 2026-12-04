@@ -1,0 +1,14 @@
+
+{
+  "faction": "osu!",
+  "templates": [
+    {
+      "name": "osu! Template",
+      "x": 63,
+      "y": 63,
+      "sources": [
+        "https://raw.githubusercontent.com/arctisian918/neurotemp/refs/heads/main/osu.png"
+      ]
+    }
+  ]
+}
