@@ -4,8 +4,8 @@
   "templates": [
     {
       "name": "osu! Template",
-      "x": 63,
-      "y": 63,
+      "x": 0,
+      "y": 0,
       "sources": [
         "https://raw.githubusercontent.com/arctisian918/neurotemp/refs/heads/main/osu.png"
       ]
